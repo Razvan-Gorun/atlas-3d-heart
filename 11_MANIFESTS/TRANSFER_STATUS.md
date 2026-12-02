@@ -24,3 +24,13 @@ The earlier transfer verification reported no confirmed native `.blend` file. No
 
 ## Important
 The authoritative GLB V1.2 must remain byte-for-byte unchanged. Never overwrite it with an experimental or diagnostic version.
+
+
+## Prepared local upload package — 02.12.2026
+A local transfer package has been prepared with 38 identified source files:
+- authoritative candidate GLB V1.2 and original V4.2 GLB;
+- Stage 06 QA archives (06A–06P25 selected packages and 06P49 master audit);
+- Stage 07B, 07C, 07F and 07AP archives;
+- consolidated historical Chapter 1 transfer ZIP.
+
+The package itself is not a repository upload. It includes a SHA-256 manifest and a helper script for a local Git push. Stage 07A was not materialized into this package; Stage 07BU's full report/data and a native Blender file remain unconfirmed.
